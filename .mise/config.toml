@@ -1,7 +1,7 @@
 # https://mise.jdx.dev/configuration.html
 [tools]
 lefthook = "2.3.3"
-node = "26.15.0"
+node = "26.15.1"
 oxfmt = "0.75.0"
 "npm:renovate" = "45.40.3"
 shellcheck = "0.12.0"
